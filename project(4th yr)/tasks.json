@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build os simulator",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "main.cpp",
+        "scheduler.cpp",
+        "memory.cpp",
+        "-o",
+        "os_simulator"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
